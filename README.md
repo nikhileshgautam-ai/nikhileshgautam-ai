@@ -1,60 +1,28 @@
-# Hi 👋, I'm Nikhilesh
+# Hi, I'm Nikhilesh 👋
 
-💻 Data Engineering 
-📊 Aspiring Data Analyst | Passionate about turning data into insights  
+**Junior Software Developer** based in Gurugram, India. Python, SQL and web development, with a growing focus on AI.
 
----
+## About
+- 1.3 years of experience working with international clients on ERP-based product workflows and SQL.
+- B.Tech in Computer Science (JECRC University, 2025).
+- I build with AI tools and prompt engineering, and I am learning to build with LLM APIs.
 
-## 🚀 About Me
-- 🔍 Skilled in analyzing and transforming data for real-world use cases  
-- ⚙️ Experience in data validation, quality control & process optimization  
-- 📈 Interested in Data Analytics, ETL pipelines & dashboarding  
+## Tech
+- **Languages:** Python, SQL, C++, TypeScript
+- **Web:** React, Next.js, Tailwind CSS, REST APIs
+- **Data:** MySQL, Power BI, DAX
+- **Tools:** Git, GitHub, Jira
 
----
+## Projects
+- **[Amara Vann](https://github.com/nikhileshgautam-ai/amara-vann-resort)** - static marketing site for a resort and cafe (demo content). Next.js 16, TypeScript, Tailwind CSS v4.
+- **[Hardware Sales Analysis](https://github.com/nikhileshgautam-ai/Hardware-sales-analysis)** - MySQL + Power BI dashboard on ₹985M revenue and 2M units sold.
+- **[Car Sales Analysis](https://github.com/nikhileshgautam-ai/Car-sales-analysis)** - Power BI dashboard on $371M+ in vehicle sales (YTD, MTD, YoY).
+- **[Customer Churn Analysis](https://github.com/nikhileshgautam-ai/Customer-Churn-Analysis-PowerBi)** and **[Call Center Dashboard](https://github.com/nikhileshgautam-ai/Call-Center-Solution-Dashboard)** - Power BI.
 
-## 🛠️ Tech Stack
-- **Languages:** Python, SQL, C++, RPGLE
-- **Data Tools:** Pandas, Power BI, Excel 
-- **Tools:** Git, GitHub, Jira, Docker 
+## Currently
+- Learning FastAPI and LLM APIs
+- Building a backend project with a database and a deployed demo
 
----
-
-## 📌 Projects
-- 📊 **Sales Dashboard (Power BI)**  
-  → Built an interactive dashboard for business insights  
-
-- 🤖 **Instagram Followback Tracker (Python)**  
-  → Automated tracking of followers & followbacks  
-
-- 📈 **Data Analysis Projects (SQL + Python)**  
-  → Worked on real datasets to extract insights  
-
----
-
-## 🔥 Current Focus 
-- 📊 Improving Data Analytics & Visualization skills  
-- ⚡ Building real-world data projects  
-
----
-
-## 📫 Connect With Me
-- 💼 LinkedIn: https://www.linkedin.com/in/nikhilesh14 
-- 📧 Email: nikhileshgautam69@gmail.com  
-
----
-
-⭐️ *Always open to learning, collaborating, and building impactful data solutions!*
-<!--
-**nikhileshgautam-ai/nikhileshgautam-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Contact
+- LinkedIn: https://www.linkedin.com/in/nikhilesh14
+- Email: nikhileshgautam69@gmail.com
