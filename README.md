@@ -1,6 +1,6 @@
 # Hi, I'm Nikhilesh 👋
 
-**Junior Software Developer** based in Gurugram, India. Python, SQL and web development, with a growing focus on AI.
+**Junior Software Developer** based in Gurugram, India. Java, Python and SQL, with a focus on AI.
 
 ## About
 - 1.3 years of experience working with international clients on ERP-based product workflows and SQL.
@@ -8,20 +8,23 @@
 - I build with AI tools and prompt engineering, and I am learning to build with LLM APIs.
 
 ## Tech
-- **Languages:** Python, SQL, C++, TypeScript
-- **Web:** React, Next.js, Tailwind CSS, REST APIs
-- **Data:** MySQL, Power BI, DAX
-- **Tools:** Git, GitHub, Jira
+- **Languages:** Java, Python, SQL, C++, TypeScript
+- **Backend:** Spring Boot, FastAPI, REST APIs, JWT, Docker
+- **Web:** React, Next.js, Tailwind CSS
+- **Data:** MySQL, PostgreSQL, Power BI, DAX
+- **AI:** LLM tool calling with Ollama
+- **Tools:** Git, GitHub, GitHub Actions, Jira
 
 ## Projects
-- **[Amara Vann](https://github.com/nikhileshgautam-ai/amara-vann-resort)** - static marketing site for a resort and cafe (demo content). Next.js 16, TypeScript, Tailwind CSS v4.
-- **[Hardware Sales Analysis](https://github.com/nikhileshgautam-ai/Hardware-sales-analysis)** - MySQL + Power BI dashboard on ₹985M revenue and 2M units sold.
-- **[Car Sales Analysis](https://github.com/nikhileshgautam-ai/Car-sales-analysis)** - Power BI dashboard on $371M+ in vehicle sales (YTD, MTD, YoY).
-- **[Customer Churn Analysis](https://github.com/nikhileshgautam-ai/Customer-Churn-Analysis-PowerBi)** and **[Call Center Dashboard](https://github.com/nikhileshgautam-ai/Call-Center-Solution-Dashboard)** - Power BI.
+- **[Inventory and Order API](https://github.com/nikhileshgautam-ai/inventory-order-api)** - Java 21 and Spring Boot: role-based login with JWT, order processing that prevents overselling, tests, Docker and CI.
+- **[Warehouse Agent](https://github.com/nikhileshgautam-ai/warehouse-agent)** - manage that API by chatting. A local model picks the tools and nothing changes without approval. Python, FastAPI, Ollama.
+- **[Ask Your Data](https://github.com/nikhileshgautam-ai/ask-your-data-api)** - FastAPI service that turns plain-English questions into guarded, read-only SQL with the Claude API.
+- **[Telegram Order Bot](https://github.com/nikhileshgautam-ai/telegram-order-bot)** - cafe demo with a menu, cart, pickup slots and reminders. Python.
+- **[Amara Vann](https://github.com/nikhileshgautam-ai/amara-vann-resort)** - resort and cafe website (demo content), [live here](https://nikhileshgautam-ai.github.io/amara-vann-resort/). Next.js 16, TypeScript, Tailwind CSS v4.
+- **Power BI dashboards:** [hardware sales](https://github.com/nikhileshgautam-ai/Hardware-sales-analysis), [car sales](https://github.com/nikhileshgautam-ai/Car-sales-analysis), [customer churn](https://github.com/nikhileshgautam-ai/Customer-Churn-Analysis-PowerBi) and [call center](https://github.com/nikhileshgautam-ai/Call-Center-Solution-Dashboard).
 
 ## Currently
-- Learning FastAPI and LLM APIs
-- Building a backend project with a database and a deployed demo
+- Going deeper into Java, Spring Boot and AI agents
 
 ## Contact
 - LinkedIn: https://www.linkedin.com/in/nikhilesh14
